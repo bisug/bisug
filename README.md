@@ -2,16 +2,6 @@
 
 <img src="./assets/header.svg" width="100%" alt="Bisu Ghalan" />
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/typing.svg" alt="Typing SVG" />
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-bisu.com.np-06b6d4?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://bisu.com.np)
-[![GitHub](https://img.shields.io/badge/GitHub-bisug-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bisug)
-
-<br/>
 
 [![GitHub Followers](https://img.shields.io/github/followers/bisug?label=FOLLOWERS&style=for-the-badge&color=7c3aed&logo=github&logoColor=white)](https://github.com/bisug?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/bisug?label=STARS&style=for-the-badge&color=06b6d4&logo=github&logoColor=white)](https://github.com/bisug?tab=repositories)
@@ -23,38 +13,20 @@
 
 ## About Me
 
-> ✦ <span style="color:#06b6d4">Hi, I'm Bisu.</span> I study Cyber Security & Networking Technology at Lincoln International College, Nepal, and I'm working toward a career in <span style="color:#7c3aed">cybersecurity.</span>
+Hi, I'm [**Bisu Ghalan**](https://bisu.com.np) (`bisug`) — studying **BCS (Hons) Cyber Security & Networking Technology** at [Lincoln International College](https://licnepal.edu.np/), Nepal, and working toward a career in cybersecurity or networking.
 
-```diff
-- bisu@cyber-sec-node:~$ whoami
-+ Name       : Bisu Ghalan
-+ Username   : bisug
-+ Aim        : Cybersecurity Professional
-+ Location   : Nepal
-+ Portfolio  : https://bisu.com.np
-+ Daily OS   : Linux Mint
-
-- bisu@cyber-sec-node:~$ cat education.json
-+ {
-+   "degree"   : "BSc (Hons) Cyber Security & Networking Technology",
-+   "college"  : "Lincoln International College, Nepal",
-+   "semester" : "Semester-2"
-+ }
-
-- bisu@cyber-sec-node:~$ nmap -sV current_targets.local
-+ Starting Nmap ( https://nmap.org )
-+ PORT    STATE SERVICE       REASON
-+ 22/tcp  open  ssh           Python, C++, Go, TypeScript
-+ 80/tcp  open  http          Network Fundamentals, Packet Analysis
-+ 443/tcp open  https         Ethical Hacking, Cyber Ethics
-```
+- **Education:** BCS (Hons) Cyber Security & Networking Technology (Semester 3)
+- **Goal:** Cybersecurity or Networking Professional
+- **Location:** Bhaktapur, Nepal
+- **Focus:** [CCNA](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html) Prep, Network Fundamentals, [Windows Server](https://learn.microsoft.com/en-us/windows-server/), [Cyber Laws](https://en.wikipedia.org/wiki/Information_technology_law)
+- **Portfolio:** [bisu.com.np](https://bisu.com.np)
 
 ---
 
 ## Currently Working On
 
-- Studying Python, C++, Go, and TypeScript
-- Working through networking fundamentals (OSI, TCP/IP, routing) and packet analysis with Wireshark
+- Studying and preparing for [**CCNA**](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html) with [**Cisco Packet Tracer**](https://www.netacad.com/resources/lab-downloads)
+- Studying [**Cyber Laws**](https://en.wikipedia.org/wiki/Information_technology_law) and [**Windows Server**](https://learn.microsoft.com/en-us/windows-server/) administration
 
 ---
 
@@ -63,47 +35,64 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Databases & Storage**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-> *Redis: concepts. PostgreSQL: basics.*
+**Containers & CI/CD**
 
-**Containerization**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Operating Systems**
 
-**Tools & Environment**
+![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
+![Windows Server 2019 Standard](https://img.shields.io/badge/Windows_Server_2019_Standard-0078D4?style=flat-square&logo=windows11&logoColor=white)
+![Windows Server 2019 Datacenter](https://img.shields.io/badge/Windows_Server_2019_Datacenter-005A9E?style=flat-square&logo=windows11&logoColor=white)
 
-![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+**Editors & IDEs**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Zed IDE](https://img.shields.io/badge/Zed_IDE-1348DC?style=flat-square&logo=zedindustries&logoColor=white)
+
+**Shell, VCS & Virtualization**
+
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+
+**Networking & Security**
+
+[![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)](https://www.netacad.com/resources/lab-downloads)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat-square)
+
+**Cloud & Hosting**
+
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
 ---
 
-## Security Toolbox & Lab
+## AI CLI Tools
 
-| Tool | What I use it for |
-| :--- | :--- |
-| **Linux Mint** | Daily driver for coding, coursework, and notes |
-| **Kali Linux (VMware)** | Isolated labs for offensive security practice |
-| **Wireshark** | Packet capture & protocol analysis (TCP/IP, DNS, HTTP) |
-| **Nmap** | Host discovery, port scanning, service detection |
-| **Burp Suite (Community)** | Inspecting web requests and proxy traffic |
-| **Cisco Packet Tracer** | Network topologies, routing & switching practice |
-| **VMware** | Virtualized lab environments, snapshots before experiments |
-| **Git & GitHub** | Version control for coursework, labs & this profile |
-| **Docker (learning)** | Running isolated services & lab containers |
+*Prefer CLI-based workflows in the terminal.*
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![OpenCode CLI](https://img.shields.io/badge/OpenCode_CLI-18181B?style=flat-square&logo=opencode&logoColor=white)
+![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Copilot CLI](https://img.shields.io/badge/Copilot_CLI-20232A?style=flat-square&logo=githubcopilot&logoColor=white)
 
 ---
 
@@ -117,19 +106,6 @@
 <br/>
 
 <img src="https://raw.githubusercontent.com/bisug/bisug/output/streak.svg" width="65%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/profile-summary-card-output/github_dark/0-profile-details.svg" width="95%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="47%"/>
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="47%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/profile-summary-card-output/github_dark/4-productive-time.svg" width="95%"/>
 
 </div>
 
@@ -145,52 +121,11 @@
 
 <div align="center">
 
-## Cybersecurity Path
-
-![Cybersecurity](https://img.shields.io/badge/Career_Goal-Cybersecurity-7c3aed?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Actively_Learning-06b6d4?style=for-the-badge)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-![HackTheBox](https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge&logo=nmap&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-```diff
-root@cyber-sec-node:~/learning# cat current_focus.txt
-
-+ [>] CORE CONCEPTS
-    - Networking Fundamentals (OSI, TCP/IP, Routing)
-    - Core Programming & Logic Concepts (Python, C++, Go, TypeScript)
-    - Virtualization & Lab Setup (VMware)
-
-+ [>] PRACTICAL LABS & TOOLS
-    - Cisco Packet Tracer (Network Simulation)
-    - Wireshark (Packet Analysis & Sniffing)
-    - HackTheBox (CTFs & Practical Application)
-
-+ [>] SELF-STUDY & RESEARCH
-    - Working through scripting tutorials
-    - Building foundations in networking and programming
-```
-
-<br/>
-
-<img src="./assets/activity-frame.svg" width="100%" alt="Activity Frame" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bisug/bisug/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bisug/bisug/output/pacman-contribution-graph.svg" />
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/bisug/bisug/output/pacman-contribution-graph.svg" width="100%" />
 </picture>
-
-<img src="./assets/activity-footer.svg" width="100%" alt="Activity Footer" />
 
 </div>
 
@@ -210,5 +145,3 @@ root@cyber-sec-node:~/learning# cat current_focus.txt
 *Open to talking networking, teaming up for HackTheBox/CTFs, or contributing to open-source projects.*
 
 </div>
-
-<img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
