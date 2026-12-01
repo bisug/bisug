@@ -13,7 +13,7 @@
 
 ## About Me
 
-Hi, I'm [**Bisu Ghalan**](https://bisu.com.np) (`bisug`) — studying **BCS (Hons) Cyber Security & Networking Technology** at [Lincoln International College](https://licnepal.edu.np/), Nepal, and working toward a career in cybersecurity or networking.
+Hi, I'm [**Bisu Ghalan**](https://bisu.com.np) (`bisug`) — **Cyber Security & Networking** undergrad at [Lincoln International College](https://licnepal.edu.np/), focused on infrastructure and defense.
 
 - **Education:** BCS (Hons) Cyber Security & Networking Technology (Semester 3)
 - **Goal:** Cybersecurity or Networking Professional
