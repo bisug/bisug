@@ -79,50 +79,6 @@ jobs:
           GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN2: ${{ secrets.GITHUB_TOKEN }}
 
-      # Fetch the typing SVG once and commit it: the animation is embedded in
-      # the SVG markup, so the static copy keeps animating on GitHub.
-      # Fail loudly on invalid output so stale cards are visible in Actions.
-      - name: Save typing SVG
-        run: |
-          mkdir -p dist
-          curl -fsSL "https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Cybersecurity+Student;Ethical+Hacking+%26+CTFs;Network+Fundamentals;Python+%7C+C%2B%2B+%7C+Go+%7C+TypeScript" -o dist/typing.svg.tmp
-          if [ -s dist/typing.svg.tmp ] && head -c 100 dist/typing.svg.tmp | grep -q "<svg"; then
-            mv dist/typing.svg.tmp dist/typing.svg
-          else
-            echo "::error::typing SVG fetch failed or invalid"
-            rm -f dist/typing.svg.tmp
-            exit 1
-          fi
-
-      # Profile summary cards: generate into the workspace, then copy into
-      # ./dist so the single peaceiris step below pushes everything to the
-      # output branch together. AUTO_PUSH is disabled to avoid a second,
-      # conflicting push targeting the wrong branch.
-      - name: Generate profile summary cards
-        uses: vn7n24fzkq/github-profile-summary-cards@d9632798b299e9ad6940449a859c30742eb5b549 # v0.12.0
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          THEME: github_dark
-          AUTO_PUSH: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Merge summary cards into dist
-        run: |
-          if [ -d profile-summary-card-output ]; then
-            rm -rf dist/profile-summary-card-output
-            cp -r profile-summary-card-output ./dist/profile-summary-card-output
-            # Drop upstream README wrappers and unreferenced 3-stats.svg
-            # (duplicates stats.svg; README does not reference it).
-            rm -rf \
-              dist/profile-summary-card-output/README.md \
-              dist/profile-summary-card-output/github_dark/README.md \
-              dist/profile-summary-card-output/github_dark/3-stats.svg
-          else
-            echo "::error::profile-summary-card-output missing (rate-limit or upstream change)"
-            exit 1
-          fi
-
       - name: Push cards to output branch
         uses: peaceiris/actions-gh-pages@1ef5a1b1df4c63fe21a2242edbee6cac921ece01 # v4.1.0
         with:
