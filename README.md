@@ -107,7 +107,7 @@ Hi, I'm [**Bisu Ghalan**](https://bisu.com.np) (`bisug`) — studying **BCS (Hon
   <img src="https://raw.githubusercontent.com/bisug/bisug/output/top-langs.svg" width="49%" alt="Most-used programming languages for bisug" />
 </a>
 
-<sub>Activity overview · Most-used languages</sub>
+<sub>Contribution summary · Language mix</sub>
 
 <a href="https://github.com/bisug">
   <img src="https://raw.githubusercontent.com/bisug/bisug/output/streak.svg" width="65%" alt="GitHub contribution streak for bisug" />
