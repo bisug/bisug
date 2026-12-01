@@ -96,24 +96,32 @@ Hi, I'm [**Bisu Ghalan**](https://bisu.com.np) (`bisug`) — studying **BCS (Hon
 
 ---
 
+## GitHub Activity
+
 <div align="center">
 
-## GitHub Statistics
+<a href="https://github.com/bisug">
+  <img src="https://raw.githubusercontent.com/bisug/bisug/output/stats.svg" width="49%" alt="GitHub activity statistics for bisug" />
+</a>
+<a href="https://github.com/bisug?tab=repositories">
+  <img src="https://raw.githubusercontent.com/bisug/bisug/output/top-langs.svg" width="49%" alt="Most-used programming languages for bisug" />
+</a>
 
-| <img src="https://raw.githubusercontent.com/bisug/bisug/output/stats.svg" height="175"/> | <img src="https://raw.githubusercontent.com/bisug/bisug/output/top-langs.svg" height="175"/> |
-| :--- | :--- |
+<sub>Activity overview · Most-used languages</sub>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/streak.svg" width="65%"/>
+<a href="https://github.com/bisug">
+  <img src="https://raw.githubusercontent.com/bisug/bisug/output/streak.svg" width="65%" alt="GitHub contribution streak for bisug" />
+</a>
 
 </div>
 
-<div align="center">
-
 ## GitHub Trophies
 
-<img src="https://raw.githubusercontent.com/bisug/bisug/output/trophy.svg" width="95%"/>
+<div align="center">
+
+<a href="https://github.com/bisug?tab=achievements">
+  <img src="https://raw.githubusercontent.com/bisug/bisug/output/trophy.svg" width="95%" alt="GitHub trophies earned by bisug" />
+</a>
 
 </div>
 
@@ -131,17 +139,24 @@ Hi, I'm [**Bisu Ghalan**](https://bisu.com.np) (`bisug`) — studying **BCS (Hon
 
 ---
 
+## Get in Touch
+
 <div align="center">
 
-## ▸ Get In Touch
+I’m open to networking conversations, Hack The Box or CTF collaboration, and open-source work.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-bisu.com.np-06b6d4?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://bisu.com.np)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bisu_Ghalan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bisu-ghalan)
-[![Instagram](https://img.shields.io/badge/Instagram-oyeee.bisu-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/oyeee.bisu)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bisu.ghalan@gmail.com)
-
-<br/>
-
-*Open to talking networking, teaming up for HackTheBox/CTFs, or contributing to open-source projects.*
+<a href="https://bisu.com.np">
+  <img src="https://img.shields.io/badge/Portfolio-bisu.com.np-06b6d4?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Visit Bisu's portfolio" />
+</a>
+<a href="https://linkedin.com/in/bisu-ghalan">
+  <img src="https://img.shields.io/badge/LinkedIn-Bisu_Ghalan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Bisu on LinkedIn" />
+</a>
+<br />
+<a href="https://instagram.com/oyeee.bisu">
+  <img src="https://img.shields.io/badge/Instagram-oyeee.bisu-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow Bisu on Instagram" />
+</a>
+<a href="mailto:bisu.ghalan@gmail.com">
+  <img src="https://img.shields.io/badge/Email-bisu.ghalan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Bisu" />
+</a>
 
 </div>
