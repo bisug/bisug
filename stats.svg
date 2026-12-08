@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bisu Ghalan&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 21, Total Commits  : 1951, Total PRs: 41, Total PRs Merged: 28, Merged PRs Percentage: 68.29, Total Issues: 1, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 21, Total Commits  : 1999, Total PRs: 41, Total PRs Merged: 28, Merged PRs Percentage: 68.29, Total Issues: 1, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 133.3043651014076;
+        stroke-dashoffset: 132.9498448102724;
       }
     }
   
