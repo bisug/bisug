@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bisu Ghalan&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 21, Total Commits  : 2105, Total PRs: 41, Total PRs Merged: 29, Merged PRs Percentage: 70.73, Total Issues: 1, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 21, Total Commits  : 2105, Total PRs: 43, Total PRs Merged: 29, Merged PRs Percentage: 67.44, Total Issues: 1, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 132.20750275172793;
+        stroke-dashoffset: 131.23427600748224;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >41</text>
+      >43</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >70.73 %</text>
+      >67.44 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -259,7 +259,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >13</text>
+      >14</text>
     </g>
   </g>
     </svg>
