@@ -3,46 +3,81 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-minimal.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-minimal-light.svg" />
-      <img src="./assets/hero-minimal-light.svg" width="100%" alt="Bisu Ghalan, Cyber Security and Networking undergraduate in Kathmandu, CCNA in progress" />
+      <img src="./assets/hero-minimal-light.svg" width="100%" alt="Bisu Ghalan — Cybersecurity, Networking, Developer — Bhaktapur, Nepal" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://bisu.com.np">Portfolio</a> ·
-  <a href="https://linkedin.com/in/bisu-ghalan">LinkedIn</a> ·
+  <a href="https://bisu.com.np">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/bisu-ghalan">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:bisu.ghalan@gmail.com">Email</a>
 </p>
 
-I'm **Bisu Ghalan** (`bisug`), a BCS (Hons) Cyber Security and Networking student in Semester 3 at Lincoln International College, Kathmandu. I'm preparing for the CCNA and looking for internships, learning opportunities, and networking, CTF, or development collaborations.
+---
 
-Most of my main code projects are private right now, including Flask/FastAPI backends and MongoDB-backed Telegram bots. Public labs and write-ups are in progress.
+Hi, I'm **Bisu Ghalan** (`bisug`), from Bhaktapur, Nepal <img src="./assets/nepal-flag.svg" width="12" height="14" align="absmiddle" alt="Nepal flag" />.
+
+I like understanding how networks and systems work, and how to secure them. I also build backends with Flask and FastAPI, and MTProto Telegram bots (Kurigram/Pyrogram) with MongoDB.
+
+Most of my code is private for now. I'm working on publishing networking labs and write-ups here.
 
 ## Currently working on
 
-- CCNA prep with routing and switching labs in Cisco Packet Tracer
-- Windows Server 2019, cyber law, and core security coursework in Semester 3
-- Traffic analysis with Wireshark, scanning with Nmap on Kali Linux, and VMware lab setups
-- CTF practice and Linux administration (Linux Mint daily)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/working-on.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/working-on-light.svg" />
+    <img src="./assets/working-on-light.svg" width="100%" alt="Currently working on: CCNA prep, traffic analysis and scanning, VMware labs, CTFs and Linux" />
+  </picture>
+</p>
+
+<details>
+<summary>Show details</summary>
+
+- **01 · CCNA Prep** — Preparing for the CCNA with hands-on routing and switching topologies in Cisco Packet Tracer.
+- **02 · Traffic & Scanning** — Analysing network traffic with Wireshark and practising scanning workflows with Nmap on Kali Linux.
+- **03 · Virtual Labs** — Building isolated lab setups in VMware to test networking and system configurations safely.
+- **04 · CTFs & Linux** — Practising CTFs and handling day-to-day Linux administration and Bash scripting on Linux Mint.
+
+</details>
 
 ## Skills and tools
 
 <p align="center">
-  <img src="./assets/stack-marquee.svg" width="100%" alt="Python, C++, Go, Bash, Git, GitHub Actions, Docker, VMware, Cisco Packet Tracer, Wireshark, Nmap, Windows Server 2019, Linux Mint, Kali Linux, PostgreSQL, MongoDB, Cloudflare, Vercel, Heroku" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-marquee.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-marquee-light.svg" />
+    <img src="./assets/stack-marquee-light.svg" width="100%" alt="Python, Flask, FastAPI, Kurigram, Pyrogram, Go, Bash, C++, Docker, Git, GitHub Actions, Cisco Packet Tracer, Wireshark, Nmap, Kali Linux, VMware, Windows Server 2019, Linux Mint, PostgreSQL, MongoDB, Cloudflare, Vercel, Heroku" />
+  </picture>
 </p>
 
-| Skill / tool | Category | Level / how I use it |
-| :--- | :--- | :--- |
-| Python | Language | Beyond beginner; Flask, FastAPI, and other libraries |
-| Go | Language | Just past beginner; still learning |
-| Bash | Language | Daily use on Linux Mint |
-| C++ | Language | Beginner |
-| Cisco Packet Tracer, Wireshark, Nmap, Kali Linux, VMware | Networking and security | Coursework and home labs |
-| Linux Mint, Windows Server 2019, Docker | Systems and containers | Daily OS, server labs, and containers |
-| Git, GitHub Actions | Workflow | Version control and CI |
-| PostgreSQL, MongoDB | Databases | PostgreSQL via Supabase; MongoDB in Telegram bots |
-| Cloudflare, Vercel, Heroku | Hosting and edge | App deployment and DNS |
+<details>
+<summary>Show breakdown</summary>
+
+- **Languages** — Python (Flask, FastAPI, Kurigram/Pyrogram), Go (past the basics), Bash (daily on Linux Mint), C++ (beginner).
+- **Networking & security** — Cisco Packet Tracer, Wireshark, Nmap, Kali Linux, VMware.
+- **Systems & workflow** — Linux Mint, Windows Server 2019, Docker, Git, GitHub Actions.
+- **Databases** — PostgreSQL (via Supabase), MongoDB (MTProto Telegram bots).
+- **Hosting & edge** — Cloudflare, Vercel, Heroku.
+
+</details>
+
+## Education
+
+**BCS (Hons) Cyber Security and Networking**  
+Lincoln International College, Kathmandu · Started Nov 2025
+
+Coursework so far:
+
+- Computer Networks
+- Data Communication and Networking
+- Operating Systems
+- Object-Oriented Programming
+- Windows Server Administration
+- Cyber Law (Cyber Security Legal Issues and Policy)
+- CCNA
 
 ## Contact
 
-Open to internships, CTF teams, networking labs, and collaborations. Reach me at [bisu.ghalan@gmail.com](mailto:bisu.ghalan@gmail.com), on [LinkedIn](https://linkedin.com/in/bisu-ghalan), or through [bisu.com.np](https://bisu.com.np).
+Open to internships, CTF teams, and networking or development collaborations. Reach me by email at [bisu.ghalan@gmail.com](mailto:bisu.ghalan@gmail.com), on [LinkedIn](https://linkedin.com/in/bisu-ghalan), or via [bisu.com.np](https://bisu.com.np).

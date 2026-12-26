@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-label="Currently working on: CCNA, Traffic analysis, VMware labs, CTFs and Linux">
+  <title>Currently working on</title>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: .2; } }
+    .p0 { animation: blink 2.4s ease-in-out 0s infinite; }
+    .p1 { animation: blink 2.4s ease-in-out .6s infinite; }
+    .p2 { animation: blink 2.4s ease-in-out 1.2s infinite; }
+    .p3 { animation: blink 2.4s ease-in-out 1.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { .p0, .p1, .p2, .p3 { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="sheen-wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0f0f" stop-opacity=".04" />
+      <stop offset=".6" stop-color="#0f0f0f" stop-opacity=".005" />
+    </linearGradient>
+    <linearGradient id="edge-wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0f0f" stop-opacity=".22" />
+      <stop offset=".5" stop-color="#0f0f0f" stop-opacity=".06" />
+      <stop offset="1" stop-color="#0f0f0f" stop-opacity=".14" />
+    </linearGradient>
+    <pattern id="grid-wl" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#0f0f0f" stroke-opacity=".05" />
+    </pattern>
+    <radialGradient id="fade-mask-wl" cx=".3" cy=".4" r=".8">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset="1" stop-color="#000" />
+    </radialGradient>
+    <mask id="gm-wl">
+      <rect width="960" height="168" fill="url(#fade-mask-wl)" />
+    </mask>
+    <clipPath id="clip-wl">
+      <rect x="1.5" y="1.5" width="957" height="165" rx="24" />
+    </clipPath>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="957" height="165" rx="24" fill="#fafafa" />
+  <g clip-path="url(#clip-wl)">
+    <rect width="960" height="168" fill="url(#grid-wl)" mask="url(#gm-wl)" />
+    <rect width="960" height="168" fill="url(#sheen-wl)" />
+  </g>
+  <rect x="1.5" y="1.5" width="957" height="165" rx="24" fill="none" stroke="url(#edge-wl)" stroke-width="1.2" />
+
+  <!-- Card 1: CCNA -->
+  <g transform="translate(20, 20)">
+    <rect width="452" height="58" rx="14" fill="#0f0f0f" fill-opacity=".03" stroke="#666666" stroke-opacity=".42" stroke-dasharray="4 3" />
+    <circle cx="24" cy="29" r="3.5" fill="#181818" class="p0" />
+    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#141414">CCNA Prep</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#6f6f6f">Routing &amp; switching · Packet Tracer</text>
+    <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#888888">01</text>
+  </g>
+
+  <!-- Card 2: Traffic & Recon -->
+  <g transform="translate(488, 20)">
+    <rect width="452" height="58" rx="14" fill="#0f0f0f" fill-opacity=".03" stroke="#666666" stroke-opacity=".42" stroke-dasharray="4 3" />
+    <circle cx="24" cy="29" r="3.5" fill="#181818" class="p1" />
+    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#141414">Traffic &amp; Scanning</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#6f6f6f">Wireshark · Nmap · Kali Linux</text>
+    <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#888888">02</text>
+  </g>
+
+  <!-- Card 3: VMware Labs -->
+  <g transform="translate(20, 90)">
+    <rect width="452" height="58" rx="14" fill="#0f0f0f" fill-opacity=".03" stroke="#666666" stroke-opacity=".42" stroke-dasharray="4 3" />
+    <circle cx="24" cy="29" r="3.5" fill="#181818" class="p2" />
+    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#141414">Virtual Labs</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#6f6f6f">Multi-VM topologies · VMware</text>
+    <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#888888">03</text>
+  </g>
+
+  <!-- Card 4: CTFs & Linux -->
+  <g transform="translate(488, 90)">
+    <rect width="452" height="58" rx="14" fill="#0f0f0f" fill-opacity=".03" stroke="#666666" stroke-opacity=".42" stroke-dasharray="4 3" />
+    <circle cx="24" cy="29" r="3.5" fill="#181818" class="p3" />
+    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#141414">CTFs &amp; Linux</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#6f6f6f">Daily admin · Linux Mint &amp; Bash</text>
+    <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#888888">04</text>
+  </g>
+</svg>

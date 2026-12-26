@@ -85,6 +85,12 @@
     <circle cx="7" cy="7" r="2.1" />
   </g>
   <text class="mono" x="294" y="176" font-size="13" fill="#6f6f6f">Bhaktapur, Nepal</text>
+  <!-- Nepal flag -->
+  <g transform="translate(426, 164)">
+    <path d="M0,0 L11,7 L4.4,7 L12,14 L0,14 Z" fill="#DC143C" stroke="#003893" stroke-width="1.1" stroke-linejoin="miter" />
+    <circle cx="3.3" cy="4.7" r="1.2" fill="#ffffff" />
+    <circle cx="3.8" cy="10.9" r="1.6" fill="#ffffff" />
+  </g>
 
   <!-- Subtle 4-point sparkle accents -->
   <g transform="translate(896, 52) scale(.62)">
