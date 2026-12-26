@@ -28,12 +28,13 @@ I'm **Bisu Ghalan** ([`bisug`](https://github.com/bisug)), a Cyber Security and 
 <img src="./assets/title-activity.svg" width="100%" alt="GitHub activity" />
 
 <p align="center">
-  <a href="https://github.com/bisug"><img src="https://raw.githubusercontent.com/bisug/bisug/output/stats.svg" width="49%" alt="GitHub statistics" /></a>
-  <a href="https://github.com/bisug?tab=repositories"><img src="https://raw.githubusercontent.com/bisug/bisug/output/top-langs.svg" width="49%" alt="Most-used languages" /></a>
+  <a href="https://github.com/bisug"><img src="https://raw.githubusercontent.com/bisug/bisug/output/stats.svg" width="100%" alt="GitHub statistics" /></a>
   <br/>
-  <a href="https://github.com/bisug"><img src="https://raw.githubusercontent.com/bisug/bisug/output/streak.svg" width="65%" alt="Contribution streak" /></a>
+  <a href="https://github.com/bisug?tab=repositories"><img src="https://raw.githubusercontent.com/bisug/bisug/output/top-langs.svg" width="100%" alt="Most-used languages" /></a>
   <br/>
-  <a href="https://github.com/bisug?tab=achievements"><img src="https://raw.githubusercontent.com/bisug/bisug/output/trophy.svg" width="65%" alt="GitHub trophies" /></a>
+  <a href="https://github.com/bisug"><img src="https://raw.githubusercontent.com/bisug/bisug/output/streak.svg" width="100%" alt="Contribution streak" /></a>
+  <br/>
+  <a href="https://github.com/bisug?tab=achievements"><img src="https://raw.githubusercontent.com/bisug/bisug/output/trophy.svg" width="100%" alt="GitHub trophies" /></a>
 </p>
 
 <img src="./assets/title-stack.svg" width="100%" alt="Toolkit" />
