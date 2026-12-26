@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-label="Currently working on: CCNA, Traffic analysis, VMware labs, CTFs and Linux">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-label="Currently working on: CCNA prep, networking fundamentals, virtual labs, self-learning and scripting">
   <title>Currently working on</title>
   <style>
     .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
@@ -47,7 +47,7 @@
     <rect width="452" height="58" rx="14" fill="#fff" fill-opacity=".04" stroke="#989898" stroke-opacity=".42" stroke-dasharray="4 3" />
     <circle cx="24" cy="29" r="3.5" fill="#e8e8e8" class="p0" />
     <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#ededed">CCNA Prep</text>
-    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Routing &amp; switching · Packet Tracer</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Routing, switching &amp; exam study</text>
     <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#676767">01</text>
   </g>
 
@@ -55,8 +55,8 @@
   <g transform="translate(488, 20)">
     <rect width="452" height="58" rx="14" fill="#fff" fill-opacity=".04" stroke="#989898" stroke-opacity=".42" stroke-dasharray="4 3" />
     <circle cx="24" cy="29" r="3.5" fill="#e8e8e8" class="p1" />
-    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#ededed">Traffic &amp; Scanning</text>
-    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Wireshark · Nmap · Kali Linux</text>
+    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#ededed">Networking Fundamentals</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Core protocols &amp; how networks work</text>
     <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#676767">02</text>
   </g>
 
@@ -65,7 +65,7 @@
     <rect width="452" height="58" rx="14" fill="#fff" fill-opacity=".04" stroke="#989898" stroke-opacity=".42" stroke-dasharray="4 3" />
     <circle cx="24" cy="29" r="3.5" fill="#e8e8e8" class="p2" />
     <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#ededed">Virtual Labs</text>
-    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Multi-VM topologies · VMware</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">VMware · Packet Tracer · isolated setups</text>
     <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#676767">03</text>
   </g>
 
@@ -73,8 +73,8 @@
   <g transform="translate(488, 90)">
     <rect width="452" height="58" rx="14" fill="#fff" fill-opacity=".04" stroke="#989898" stroke-opacity=".42" stroke-dasharray="4 3" />
     <circle cx="24" cy="29" r="3.5" fill="#e8e8e8" class="p3" />
-    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#ededed">CTFs &amp; Linux</text>
-    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Daily admin · Linux Mint &amp; Bash</text>
+    <text class="sans" x="40" y="27" font-size="16" font-weight="600" fill="#ededed">Self-Learning &amp; Scripting</text>
+    <text class="mono" x="40" y="45" font-size="12" fill="#8f8f8f">Online resources, scripts &amp; tools</text>
     <text class="mono" x="432" y="33" text-anchor="end" font-size="11" fill="#676767">04</text>
   </g>
 </svg>

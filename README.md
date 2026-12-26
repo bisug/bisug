@@ -20,17 +20,17 @@ Most of my projects are private for now. I'm focused on learning, practising, an
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/working-on.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/working-on-light.svg" />
-    <img src="./assets/working-on-light.svg" width="100%" alt="Currently working on: CCNA prep, traffic analysis and scanning, VMware labs, CTFs and Linux" />
+    <img src="./assets/working-on-light.svg" width="100%" alt="Currently working on: CCNA prep, networking fundamentals, virtual labs, self-learning and scripting" />
   </picture>
 </p>
 
 <details>
 <summary>Show details</summary>
 
-- **01 · CCNA Prep** — Preparing for the CCNA with hands-on routing and switching topologies in Cisco Packet Tracer.
-- **02 · Traffic & Scanning** — Analysing network traffic with Wireshark and practising scanning workflows with Nmap on Kali Linux.
-- **03 · Virtual Labs** — Building isolated lab setups in VMware to test networking and system configurations safely.
-- **04 · CTFs & Linux** — Practising CTFs and handling day-to-day Linux administration and Bash scripting on Linux Mint.
+- **01 · CCNA Prep** — Preparing for the CCNA with hands-on routing and switching labs.
+- **02 · Networking Fundamentals** — Building a strong foundation in core protocols and how networks operate.
+- **03 · Virtual Labs** — Creating isolated lab setups in VMware and Packet Tracer to practise safely.
+- **04 · Self-Learning & Scripting** — Learning from online resources, writing scripts, and exploring new tools.
 
 </details>
 
