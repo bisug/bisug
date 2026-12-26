@@ -55,11 +55,23 @@ Most of my code is private for now. I'm working on publishing networking labs an
 <details>
 <summary>Show breakdown</summary>
 
-- **Languages** — Python (Flask, FastAPI, Kurigram/Pyrogram), Go (past the basics), Bash (daily on Linux Mint), C++ (beginner).
-- **Networking & security** — Cisco Packet Tracer, Wireshark, Nmap, Kali Linux, VMware.
-- **Systems & workflow** — Linux Mint, Windows Server 2019, Docker, Git, GitHub Actions.
-- **Databases** — PostgreSQL (via Supabase), MongoDB (MTProto Telegram bots).
-- **Hosting & edge** — Cloudflare, Vercel, Heroku.
+**Languages**
+- Python — comfortable with Flask, FastAPI, and Kurigram/Pyrogram
+- Go — past the basics, still building fluency
+- Bash — daily use on Linux Mint
+- C++ — beginner
+
+**Networking and security**
+- Cisco Packet Tracer — routing and switching labs for CCNA
+- Wireshark — traffic analysis
+- Nmap and Kali Linux — scanning labs
+- VMware — isolated lab setups
+
+**Systems, databases and hosting**
+- Systems — Linux Mint (daily), Windows Server 2019 (coursework), Docker
+- Workflow — Git, GitHub Actions
+- Databases — PostgreSQL (via Supabase), MongoDB (MTProto Telegram bots)
+- Hosting and edge — Cloudflare, Vercel, Heroku
 
 </details>
 
@@ -67,6 +79,9 @@ Most of my code is private for now. I'm working on publishing networking labs an
 
 **BCS (Hons) Cyber Security and Networking**  
 Lincoln International College, Kathmandu · Started Nov 2025
+
+<details>
+<summary>Show details</summary>
 
 Coursework so far:
 
@@ -77,6 +92,8 @@ Coursework so far:
 - Windows Server Administration
 - Cyber Law (Cyber Security Legal Issues and Policy)
 - CCNA
+
+</details>
 
 ## Contact
 
