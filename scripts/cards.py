@@ -34,9 +34,10 @@ SHADES = ["#ededed", "#cacaca", "#a4a4a4", "#828282", "#606060", "#444444"]
 def fetch(owner):
     query = """query($owner:String!){
       user(login:$owner){
-        login publicRepos followers
-        repositories(first:100,ownerAffiliations:OWNER,orderBy:{field:STARGAZERS,direction:DESC}){
-          nodes{stargazersCount languages(first:10){edges{size node{name}}}}
+        login followers{totalCount}
+        repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,orderBy:{field:STARGAZERS,direction:DESC}){
+          totalCount
+          nodes{stargazerCount languages(first:10){edges{size node{name}}}}
         }
         contributionsCollection{
           totalCommitContributions totalIssueContributions
@@ -91,9 +92,9 @@ def collect(user):
     cc = user["contributionsCollection"]
     return {
         "owner": user["login"],
-        "stars": sum(r["stargazersCount"] for r in repos),
-        "repos": user["publicRepos"],
-        "followers": user["followers"],
+        "stars": sum(r["stargazerCount"] for r in repos),
+        "repos": user["repositories"]["totalCount"],
+        "followers": user["followers"]["totalCount"],
         "commits": cc["totalCommitContributions"],
         "prs": cc["totalPullRequestContributions"],
         "reviews": cc["totalPullRequestReviewContributions"],
