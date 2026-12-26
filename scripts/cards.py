@@ -140,23 +140,23 @@ def sparkle(x, y, s=1.0):
     return f'<g transform="translate({x},{y}) scale({s})"><path d="{STAR}" fill="#fff"/></g>'
 
 
-def eyebrow(text, x=30, y=36):
-    return f'<text class="mono" x="{x}" y="{y}" font-size="11" fill="#7a7a7a" letter-spacing="2">{escape(text)}</text>'
+def eyebrow(text, x=24, y=28):
+    return f'<text class="mono" x="{x}" y="{y}" font-size="10" fill="#7a7a7a" letter-spacing="2">{escape(text)}</text>'
 
 
-def tile(x, y, w, h, label, value, sub="", u=""):
+def tile(x, y, w, h, label, value, sub=""):
     s = (
-        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="#141414" '
+        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#141414" '
         f'stroke="#989898" stroke-opacity=".35" stroke-dasharray="4 4"/>'
     )
-    s += f'<text class="mono" x="{x + 20}" y="{y + 28}" font-size="11" fill="#8a8a8a" letter-spacing="1.5">{escape(label)}</text>'
-    s += f'<text class="sans" x="{x + 20}" y="{y + 66}" font-size="32" font-weight="700" fill="#ededed">{escape(str(value))}</text>'
+    s += f'<text class="mono" x="{x + 16}" y="{y + 19}" font-size="10" fill="#8a8a8a" letter-spacing="1.2">{escape(label)}</text>'
+    s += f'<text class="sans" x="{x + 16}" y="{y + h - 11}" font-size="23" font-weight="700" fill="#ededed">{escape(str(value))}</text>'
     if sub:
-        s += f'<text class="mono" x="{x + w - 20}" y="{y + 64}" text-anchor="end" font-size="10" fill="#676767">{escape(sub)}</text>'
+        s += f'<text class="mono" x="{x + w - 16}" y="{y + h - 13}" text-anchor="end" font-size="10" fill="#676767">{escape(sub)}</text>'
     return s
 
 
-def hex_badge(cx, cy, text, r=28, u=""):
+def hex_badge(cx, cy, text, r=19):
     scale = r / 72
     return (
         f'<g transform="translate({cx},{cy}) scale({scale:.3f})">'
@@ -166,14 +166,14 @@ def hex_badge(cx, cy, text, r=28, u=""):
 
 
 def stats_card(d):
-    W, H, u = 1200, 290, "st"
-    body = defs(u, W, H) + shell(u, W, H)
-    body += f'<g transform="translate(150,152) scale(.74)">'
+    W, H, u = 1200, 172, "st"
+    body = defs(u, W, H, 24) + shell(u, W, H, 24)
+    body += '<g transform="translate(112,102) scale(.52)">'
     body += '<circle r="112" fill="none" stroke="#fff" stroke-opacity=".14" stroke-dasharray="2 9"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="40s" repeatCount="indefinite"/></circle>'
     body += f'<path d="{HEX}" fill="#161616" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>'
     body += '<text class="sans" x="0" y="14" text-anchor="middle" font-size="46" font-weight="700" fill="#ededed" letter-spacing="2">GH</text>'
     body += sparkle(54, -56, 1) + "</g>"
-    body += eyebrow(f"GITHUB STATS · @{d['owner']}", 310, 46)
+    body += eyebrow(f"GITHUB STATS · @{d['owner']}")
     items = [
         ("STARS", d["stars"]),
         ("COMMITS", d["commits"]),
@@ -183,45 +183,44 @@ def stats_card(d):
         ("REPOSITORIES", d["repos"]),
     ]
     for i, (label, val) in enumerate(items):
-        x = 310 + (i % 3) * 290
-        y = 70 + (i // 3) * 104
-        body += tile(x, y, 272, 92, label, val)
+        x = 220 + (i % 3) * 316
+        y = 42 + (i // 3) * 62
+        body += tile(x, y, 302, 54, label, val)
     return svg(W, H, body, f"GitHub stats for {d['owner']}")
 
 
 def langs_card(d):
-    W, H, u = 1200, 290, "lg"
-    body = defs(u, W, H) + shell(u, W, H)
+    W, H, u = 1200, 180, "lg"
+    body = defs(u, W, H, 24) + shell(u, W, H, 24)
     body += eyebrow("TOP LANGUAGES · BY BYTES")
     langs = d["languages"] or [("None", 1)]
     total = sum(v for _, v in langs) or 1
-    cx, cy, r = 165, 168, 88
+    cx, cy, r = 116, 108, 54
     circ = 2 * 3.14159265 * r
     offset = 0.0
     for i, (name, size) in enumerate(langs):
-        frac = size / total
-        dash = frac * circ
+        dash = size / total * circ
         body += (
             f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{SHADES[i % 6]}" '
-            f'stroke-width="22" stroke-dasharray="{dash:.2f} {circ - dash:.2f}" '
+            f'stroke-width="16" stroke-dasharray="{dash:.2f} {circ - dash:.2f}" '
             f'stroke-dashoffset="{-offset:.2f}" transform="rotate(-90 {cx} {cy})"/>'
         )
         offset += dash
-    body += f'<text class="mono" x="{cx}" y="{cy + 5}" text-anchor="middle" font-size="12" fill="#bcbcbc" letter-spacing="2">TOP {len(langs)}</text>'
+    body += f'<text class="mono" x="{cx}" y="{cy + 4}" text-anchor="middle" font-size="10" fill="#bcbcbc" letter-spacing="1.5">TOP {len(langs)}</text>'
     for i, (name, size) in enumerate(langs):
         pct = size / total * 100
-        y = 62 + i * 37
-        body += f'<circle cx="330" cy="{y + 3}" r="4.5" fill="{SHADES[i % 6]}"/>'
-        body += f'<text class="mono" x="346" y="{y + 7}" font-size="13" fill="#e0e0e0">{escape(name)}</text>'
-        body += f'<text class="mono" x="1140" y="{y + 7}" text-anchor="end" font-size="12" fill="#8a8a8a">{pct:.1f}%</text>'
-        body += f'<rect x="560" y="{y - 4}" width="480" height="10" rx="5" fill="#fff" fill-opacity=".06"/>'
-        body += f'<rect x="560" y="{y - 4}" width="{max(4, 480 * size / total):.1f}" height="10" rx="5" fill="{SHADES[i % 6]}"/>'
+        y = 52 + i * 22
+        body += f'<circle cx="230" cy="{y - 4}" r="3.5" fill="{SHADES[i % 6]}"/>'
+        body += f'<text class="mono" x="244" y="{y}" font-size="11" fill="#e0e0e0">{escape(name)}</text>'
+        body += f'<text class="mono" x="1176" y="{y}" text-anchor="end" font-size="11" fill="#8a8a8a">{pct:.1f}%</text>'
+        body += f'<rect x="440" y="{y - 8}" width="680" height="8" rx="4" fill="#fff" fill-opacity=".06"/>'
+        body += f'<rect x="440" y="{y - 8}" width="{max(4, 680 * size / total):.1f}" height="8" rx="4" fill="{SHADES[i % 6]}"/>'
     return svg(W, H, body, "Most used languages")
 
 
 def streak_card(d):
-    W, H, u = 1200, 220, "sk"
-    body = defs(u, W, H) + shell(u, W, H)
+    W, H, u = 1200, 128, "sk"
+    body = defs(u, W, H, 24) + shell(u, W, H, 24)
     body += eyebrow("CONTRIBUTION STREAK")
     cells = [
         ("TOTAL CONTRIBUTIONS", d["contributions"], d["range"]),
@@ -229,10 +228,8 @@ def streak_card(d):
         ("LONGEST STREAK", f"{d['longest_streak']} days", d["longest_range"]),
     ]
     for i, (label, val, sub) in enumerate(cells):
-        x = 30 + i * 386
-        body += tile(x, 60, 372, 138, label, val, sub)
-        if i < 2:
-            body += f'<path d="M{x + 380} 76 V186" stroke="#fff" stroke-opacity=".07"/>'
+        x = 24 + i * 388
+        body += tile(x, 42, 376, 68, label, val, sub)
     return svg(W, H, body, "GitHub contribution streak")
 
 
@@ -243,8 +240,8 @@ def rank(points):
 
 
 def trophy_card(d):
-    W, H, u = 1200, 280, "tr"
-    body = defs(u, W, H) + shell(u, W, H)
+    W, H, u = 1200, 180, "tr"
+    body = defs(u, W, H, 24) + shell(u, W, H, 24)
     body += eyebrow("GITHUB TROPHIES")
     trophies = [
         ("COMMITS", d["commits"]),
@@ -257,19 +254,19 @@ def trophy_card(d):
         ("LONG STREAK", d["longest_streak"]),
     ]
     for i, (label, points) in enumerate(trophies):
-        x = 30 + (i % 4) * 290
-        y = 60 + (i // 4) * 104
+        x = 24 + (i % 4) * 290
+        y = 42 + (i // 4) * 66
         letter = rank(points)
-        bar = min(240, max(12, round(points / 100 * 240))) if letter != "S" else 240
+        bar = 176 if letter == "S" else min(176, max(8, round(points / 100 * 176)))
         body += (
-            f'<rect x="{x}" y="{y}" width="276" height="92" rx="18" fill="#141414" '
+            f'<rect x="{x}" y="{y}" width="278" height="58" rx="14" fill="#141414" '
             f'stroke="#989898" stroke-opacity=".35" stroke-dasharray="4 4"/>'
         )
-        body += hex_badge(x + 40, y + 46, letter, 26, u)
-        body += f'<text class="mono" x="{x + 78}" y="{y + 36}" font-size="10.5" fill="#bcbcbc" letter-spacing="1">{escape(label)}</text>'
-        body += f'<text class="sans" x="{x + 78}" y="{y + 60}" font-size="20" font-weight="700" fill="#ededed">{points} pt</text>'
-        body += f'<rect x="{x + 78}" y="{y + 72}" width="176" height="4" rx="2" fill="#fff" fill-opacity=".08"/>'
-        body += f'<rect x="{x + 78}" y="{y + 72}" width="{bar * 0.73:.1f}" height="4" rx="2" fill="#d0d0d0"/>'
+        body += hex_badge(x + 30, y + 29, letter)
+        body += f'<text class="mono" x="{x + 58}" y="{y + 23}" font-size="9.5" fill="#bcbcbc" letter-spacing="1">{escape(label)}</text>'
+        body += f'<text class="sans" x="{x + 58}" y="{y + 44}" font-size="16" font-weight="700" fill="#ededed">{points} pt</text>'
+        body += f'<rect x="{x + 58}" y="{y + 50}" width="176" height="3" rx="1.5" fill="#fff" fill-opacity=".08"/>'
+        body += f'<rect x="{x + 58}" y="{y + 50}" width="{bar}" height="3" rx="1.5" fill="#d0d0d0"/>'
     return svg(W, H, body, "GitHub trophies")
 
 
