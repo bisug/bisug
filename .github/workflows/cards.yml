@@ -5,8 +5,6 @@ env:
 
 on:
   schedule:
-    # Runs daily at 00:00 UTC (pacman runs at 00:30; shared
-    # concurrency group serializes pushes to the output branch)
     - cron: "0 0 * * *"
 
   workflow_dispatch:
@@ -14,13 +12,6 @@ on:
   push:
     branches:
       - main
-
-# Shared with pacman.yml: both push to the output branch, so serialize
-# instead of racing. cancel-in-progress is false so a run never cancels
-# the other workflow's in-flight push (which would lose cards or pacman).
-concurrency:
-  group: output-branch-push
-  cancel-in-progress: false
 
 jobs:
   generate:
@@ -39,7 +30,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e856fc8de9d7729b463c468911e232cfbdc3d55e # v2.0.2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&theme=transparent&bg_color=0d1117&border_color=7c3aed&title_color=22d3ee&text_color=c4b5fd&icon_color=06b6d4&ring_color=7c3aed&show=prs_merged,prs_merged_percentage
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&theme=transparent&bg_color=0f0f0f&border_color=2e2e2e&title_color=ededed&text_color=bcbcbc&icon_color=9a9a9a&ring_color=5a5a5a&show=prs_merged,prs_merged_percentage
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -47,14 +38,14 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e856fc8de9d7729b463c468911e232cfbdc3d55e # v2.0.2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&hide_border=false&theme=transparent&bg_color=0d1117&border_color=06b6d4&title_color=22d3ee&text_color=c4b5fd&langs_count=6
+          options: username=${{ github.repository_owner }}&layout=donut&hide_border=false&theme=transparent&bg_color=0f0f0f&border_color=2e2e2e&title_color=ededed&text_color=bcbcbc&langs_count=6
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate streak stats card
         uses: DenverCoder1/github-readme-streak-stats@51cfb8879073b4c016ce6286016de0b14d179077 # v1.7.0
         with:
-          options: user=${{ github.repository_owner }}&hide_border=false&background=0d1117&stroke=7c3aed&ring=7c3aed&fire=06b6d4&currStreakLabel=22d3ee&sideLabels=c4b5fd&dates=94a3b8&disable_animations=true
+          options: user=${{ github.repository_owner }}&hide_border=false&background=0f0f0f&stroke=2e2e2e&ring=5a5a5a&fire=ededed&currStreakLabel=ededed&sideLabels=bcbcbc&dates=676767&disable_animations=true
           path: dist/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -75,6 +66,20 @@ jobs:
             echo "::error::trophy SVG render failed or invalid"
             exit 1
           fi
+          # Monochrome palette to match the README bento cards
+          python3 - <<'PY'
+          p = "dist/trophy.svg"
+          s = open(p, encoding="utf-8").read()
+          mono = {
+              "#0d1117": "#0f0f0f", "#c9d1d9": "#ededed", "#8b949e": "#bcbcbc",
+              "#f0f6fb": "#f2f2f2", "#178600": "#5a5a5a", "#ff5555": "#767676",
+              "#ff79c6": "#9a9a9a", "#388bfd": "#5a5a5a", "#0366d6": "#5a5a5a",
+              "#ffb86c": "#ededed", "#8be9fd": "#d0d0d0", "#6272a4": "#757575",
+          }
+          for a, b in mono.items():
+              s = s.replace(a, b).replace(a.upper(), b)
+          open(p, "w", encoding="utf-8").write(s)
+          PY
         env:
           GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN2: ${{ secrets.GITHUB_TOKEN }}
