@@ -45,7 +45,7 @@ jobs:
       - name: Generate streak stats card
         uses: DenverCoder1/github-readme-streak-stats@51cfb8879073b4c016ce6286016de0b14d179077 # v1.7.0
         with:
-          options: user=${{ github.repository_owner }}&hide_border=false&background=0f0f0f&stroke=2e2e2e&ring=5a5a5a&fire=ededed&currStreakLabel=ededed&sideLabels=bcbcbc&dates=676767&disable_animations=true
+          options: user=${{ github.repository_owner }}&hide_border=false&background=0f0f0f&stroke=2e2e2e&ring=5a5a5a&fire=ededed&currStreakNum=ededed&sideNums=ededed&currStreakLabel=ededed&sideLabels=bcbcbc&dates=676767&disable_animations=true
           path: dist/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -66,23 +66,12 @@ jobs:
             echo "::error::trophy SVG render failed or invalid"
             exit 1
           fi
-          # Monochrome palette to match the README bento cards
-          python3 - <<'PY'
-          p = "dist/trophy.svg"
-          s = open(p, encoding="utf-8").read()
-          mono = {
-              "#0d1117": "#0f0f0f", "#c9d1d9": "#ededed", "#8b949e": "#bcbcbc",
-              "#f0f6fb": "#f2f2f2", "#178600": "#5a5a5a", "#ff5555": "#767676",
-              "#ff79c6": "#9a9a9a", "#388bfd": "#5a5a5a", "#0366d6": "#5a5a5a",
-              "#ffb86c": "#ededed", "#8be9fd": "#d0d0d0", "#6272a4": "#757575",
-          }
-          for a, b in mono.items():
-              s = s.replace(a, b).replace(a.upper(), b)
-          open(p, "w", encoding="utf-8").write(s)
-          PY
         env:
           GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN2: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Apply bento design to cards
+        run: python3 scripts/bento.py dist/stats.svg dist/top-langs.svg dist/streak.svg dist/trophy.svg
 
       - name: Push cards to output branch
         uses: peaceiris/actions-gh-pages@1ef5a1b1df4c63fe21a2242edbee6cac921ece01 # v4.1.0
