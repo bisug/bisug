@@ -12,7 +12,7 @@
 
 I'm **Bisu Ghalan** ([`bisug`](https://github.com/bisug)), a Cyber Security and Networking undergraduate working toward a career in security and networking.
 
-- **Now:** BCS (Hons), Semester 3, at Lincoln International College, Bhaktapur
+- **Now:** BCS (Hons), Semester 3, at Lincoln International College, Kathmandu
 - **Learning:** CCNA, Windows Server, cyber law and CTFs
 - **Ask me about:** networking, Linux, security and the command line
 
