@@ -97,4 +97,35 @@ Coursework so far:
 
 ## Contact
 
-Open to internships, CTF teams, and networking or development collaborations. Reach me by email at [bisu.ghalan@gmail.com](mailto:bisu.ghalan@gmail.com), on [LinkedIn](https://linkedin.com/in/bisu-ghalan), or via [bisu.com.np](https://bisu.com.np).
+Open to internships, CTF teams, and networking or development collaborations.
+
+<p align="left">
+  <a href="mailto:bisu.ghalan@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
+      <img src="./assets/btn-email-light.svg" height="38" alt="Email: bisu.ghalan@gmail.com" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://wa.me/bisug">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-whatsapp.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-whatsapp-light.svg" />
+      <img src="./assets/btn-whatsapp-light.svg" height="38" alt="WhatsApp: @bisug" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://linkedin.com/in/bisu-ghalan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img src="./assets/btn-linkedin-light.svg" height="38" alt="LinkedIn: bisu-ghalan" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://bisu.com.np">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
+      <img src="./assets/btn-portfolio-light.svg" height="38" alt="Portfolio: bisu.com.np" />
+    </picture>
+  </a>
+</p>
