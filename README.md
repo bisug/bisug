@@ -8,19 +8,11 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://bisu.com.np">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/bisu-ghalan">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:bisu.ghalan@gmail.com">Email</a>
-</p>
-
----
-
 Hi, I'm **Bisu Ghalan** (`bisug`), from Bhaktapur, Nepal <img src="./assets/nepal-flag.svg" width="12" height="14" align="absmiddle" alt="Nepal flag" />.
 
-I like understanding how networks and systems work, and how to secure them. I also build backends with Flask and FastAPI, and MTProto Telegram bots (Kurigram/Pyrogram) with MongoDB.
+I like understanding how networks and systems work, and how to secure them. I also build backends with Flask and FastAPI, and MTProto Telegram bots.
 
-Most of my code is private for now. I'm working on publishing networking labs and write-ups here.
+Most of my projects are private for now. I'm focused on learning, practising, and improving my understanding of systems, networks, and cyber law.
 
 ## Currently working on
 
@@ -68,9 +60,9 @@ Most of my code is private for now. I'm working on publishing networking labs an
 - VMware — isolated lab setups
 
 **Systems, databases and hosting**
-- Systems — Linux Mint (daily), Windows Server 2019 (coursework), Docker
+- Systems — Linux Mint (daily), Windows 11, Windows Server 2019 (coursework), Docker
 - Workflow — Git, GitHub Actions
-- Databases — PostgreSQL (via Supabase), MongoDB (MTProto Telegram bots)
+- Databases — PostgreSQL (via Supabase), MongoDB
 - Hosting and edge — Cloudflare, Vercel, Heroku
 
 </details>
