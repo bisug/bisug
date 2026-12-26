@@ -7,6 +7,27 @@
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
+    @keyframes catTail {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(10deg); }
+    }
+    @keyframes catBreathe {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-1.5px); }
+    }
+    @keyframes catEar {
+      0%, 82%, 90%, 95%, 100% { transform: rotate(0deg); }
+      86% { transform: rotate(-13deg); }
+      92.5% { transform: rotate(-7deg); }
+    }
+    @keyframes catBlink {
+      0%, 44%, 49%, 92%, 97%, 100% { transform: scaleY(1); }
+      46.5%, 94.5% { transform: scaleY(0.08); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: .45; }
+      50% { opacity: 1; }
+    }
     @keyframes roleFirst {
       0%, 14% { opacity: 1; transform: translateY(0); }
       17% { opacity: 0; transform: translateY(-7px); }
@@ -19,10 +40,15 @@
       17%, 100% { opacity: 0; transform: translateY(-7px); }
     }
     .ring-spin { transform-origin: 0 0; animation: spin 48s linear infinite; }
+    .cat-tail { transform-origin: 0 0; animation: catTail 4.2s ease-in-out infinite; }
+    .cat-breathe { animation: catBreathe 3.8s ease-in-out infinite; }
+    .cat-ear { transform-origin: 0 0; animation: catEar 5.5s ease-in-out infinite; }
+    .cat-eyes { transform-origin: 0 0; animation: catBlink 6s ease-in-out infinite; }
+    .sparkle { animation: twinkle 4s ease-in-out infinite; }
     .r0 { opacity: 1; animation: roleFirst 15s cubic-bezier(.2,.7,.2,1) infinite; }
     .role { opacity: 0; animation: roleSwap 15s cubic-bezier(.2,.7,.2,1) infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .ring-spin, .r0 { animation: none; }
+      .ring-spin, .r0, .cat-tail, .cat-breathe, .cat-ear, .cat-eyes, .sparkle { animation: none; }
       .r0 { opacity: 1; transform: none; }
       .role { animation: none; display: none; }
     }
@@ -93,10 +119,79 @@
   </g>
 
   <!-- Subtle 4-point sparkle accents -->
-  <g transform="translate(896, 52) scale(.62)">
+  <g class="sparkle" transform="translate(896, 52) scale(.62)">
     <path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#888888" />
   </g>
-  <g transform="translate(868, 76) scale(.34)">
+  <g class="sparkle" style="animation-delay:1.4s" transform="translate(868, 76) scale(.34)">
     <path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#888888" />
+  </g>
+  <g class="sparkle" style="animation-delay:2.6s" transform="translate(736, 90) scale(.28)">
+    <path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#888888" />
+  </g>
+
+  <!-- Animated minimalist cat -->
+  <g transform="translate(804, 198)">
+    <!-- Subtle ground line -->
+    <line x1="-54" y1="1.5" x2="64" y2="1.5" stroke="#555555" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="4 4" stroke-linecap="round" />
+
+    <!-- Swaying tail -->
+    <g transform="translate(20, -11)">
+      <g class="cat-tail">
+        <path d="M0,0 C24,-3 44,-20 42,-44 C41,-55 33,-62 27,-57" fill="none" stroke="#222222" stroke-opacity=".85" stroke-width="12" stroke-linecap="round" />
+        <path d="M0,0 C24,-3 44,-20 42,-44 C41,-55 33,-62 27,-57" fill="none" stroke="#efefef" stroke-width="9" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <!-- Torso -->
+    <g class="cat-breathe">
+      <path d="M-21,0 C-26,-16 -24,-38 -14,-54 L14,-54 C25,-38 28,-16 22,0 Z" fill="#efefef" stroke="#222222" stroke-opacity=".85" stroke-width="1.5" stroke-linejoin="round" />
+      <!-- Folded back haunch line -->
+      <path d="M16,-30 C21,-20 19,-8 12,-1" fill="none" stroke="#7a7a7a" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round" />
+      <!-- Front paws -->
+      <path d="M-11,-14 L-11,0 M-3,-14 L-3,0" stroke="#7a7a7a" stroke-opacity=".5" stroke-width="1.1" stroke-linecap="round" />
+      <ellipse cx="-12.5" cy="-1.2" rx="5.5" ry="2.6" fill="#efefef" stroke="#222222" stroke-opacity=".85" stroke-width="1.3" />
+      <ellipse cx="-2.5" cy="-1.2" rx="5.5" ry="2.6" fill="#efefef" stroke="#222222" stroke-opacity=".85" stroke-width="1.3" />
+
+      <!-- Head -->
+      <g transform="translate(-2, -64)">
+        <!-- Left ear (twitches) -->
+        <g transform="translate(-14, -10)">
+          <g class="cat-ear">
+            <path d="M-6,4 L-3,-16 C-2.5,-18.5 0.5,-18.5 2,-16 L10,1 Z" fill="#efefef" stroke="#222222" stroke-opacity=".85" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M-2.5,-2 L-1,-11 L5,-2 Z" fill="#d8d8d8" />
+          </g>
+        </g>
+        <!-- Right ear -->
+        <g transform="translate(14, -10)">
+          <path d="M6,4 L3,-16 C2.5,-18.5 -0.5,-18.5 -2,-16 L-10,1 Z" fill="#efefef" stroke="#222222" stroke-opacity=".85" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M2.5,-2 L1,-11 L-5,-2 Z" fill="#d8d8d8" />
+        </g>
+
+        <!-- Head shape -->
+        <ellipse cx="0" cy="0" rx="22" ry="18.5" fill="#efefef" stroke="#222222" stroke-opacity=".85" stroke-width="1.5" />
+
+        <!-- Blinking eyes -->
+        <g transform="translate(0, -1)">
+          <g class="cat-eyes">
+            <ellipse cx="-8.5" cy="0" rx="2.6" ry="3.3" fill="#181818" />
+            <circle cx="-9.2" cy="-1" r="0.9" fill="#fafafa" />
+            <ellipse cx="7.5" cy="0" rx="2.6" ry="3.3" fill="#181818" />
+            <circle cx="6.8" cy="-1" r="0.9" fill="#fafafa" />
+          </g>
+        </g>
+
+        <!-- Nose & mouth -->
+        <path d="M-2.8,4 L1.8,4 L-0.5,6.8 Z" fill="#222222" />
+        <path d="M-4.8,8.5 C-3,10.5 -1.4,10 -0.5,7.2 C0.4,10 2,10.5 3.8,8.5" fill="none" stroke="#555555" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Whiskers -->
+        <g stroke="#666666" stroke-opacity=".8" stroke-width="1.1" stroke-linecap="round">
+          <line x1="-15" y1="3.5" x2="-28" y2="1.5" />
+          <line x1="-15.5" y1="6.5" x2="-29" y2="7" />
+          <line x1="14" y1="3.5" x2="27" y2="1.5" />
+          <line x1="14.5" y1="6.5" x2="28" y2="7" />
+        </g>
+      </g>
+    </g>
   </g>
 </svg>
